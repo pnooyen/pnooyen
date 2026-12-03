@@ -21,4 +21,4 @@ A toolkit where experts and their AI agents make video in code. Every frame is a
 Thai · English
 
 ### 📫 Reach me
-[CV](https://pnooyen.github.io)
+[X / Twitter](https://x.com/pnooyenx)
