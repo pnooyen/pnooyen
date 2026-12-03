@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Prayong 👋
 
-<!--
-**pnooyen/pnooyen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Technical founder and full-stack developer based in Bangkok 🇹🇭.
+10+ years across software engineering, UX, and 3D/creative tooling.
 
-Here are some ideas to get you started:
+### 🛠 What I'm building
+- **[Mixloom](https://github.com/mixloom)**: AI interior design
+- **[Wallloom](https://wallloom.com)**: fine art prints
+- **[Worksway](https://worksway.co.th)**: founder & owner
+- **[Shaderera](https://shaderera.com)**: open-source shader & creative tooling
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💬 Languages
+Thai · English
+
+### 📫 Reach me
+[CV](https://pnooyen.github.io)
